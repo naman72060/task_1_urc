@@ -1,4 +1,0 @@
-Invoking command in '/home/naman72060/task1/build/bot_teleop': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/naman72060/task1/build/bot_teleop -- -j12 -l12
-Invoked command in '/home/naman72060/task1/build/bot_teleop' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/naman72060/task1/build/bot_teleop -- -j12 -l12
-Invoking command in '/home/naman72060/task1/build/bot_teleop': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/naman72060/task1/build/bot_teleop
-Invoked command in '/home/naman72060/task1/build/bot_teleop' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/naman72060/task1/build/bot_teleop

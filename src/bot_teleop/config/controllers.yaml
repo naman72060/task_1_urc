@@ -21,10 +21,8 @@ diff_drive_controller:
 
     left_wheel_names: ["wheel_2", "wheel_3"]
     right_wheel_names: ["wheel_1", "wheel_4"]
-
-    # These dimensions must accurately match your robot's physical properties
-    wheel_separation: 0.6  # Distance between center of left and right wheels
-    wheel_radius: 0.11      # Radius of the wheels
+    wheel_separation: 0.6 
+    wheel_radius: 0.11      
 
     wheel_separation_multiplier: 1.0
     left_wheel_radius_multiplier: 1.0
@@ -32,7 +30,7 @@ diff_drive_controller:
 
     publish_rate: 50.0
     odom_frame_id: odom
-    base_frame_id: base_link   # Changed to the root link for clarity
+    base_frame_id: base_link 
     pose_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 0.01]
     twist_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 0.01]
 
@@ -40,7 +38,6 @@ diff_drive_controller:
     enable_odom_tf: true
     cmd_vel_timeout: 0.5
 
-    # Velocity and acceleration limits
     linear:
       x:
         has_velocity_limits: true
