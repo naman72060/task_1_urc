@@ -2,14 +2,14 @@
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/gazebo_sim.launch.py
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/display_rviz.launch.py
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/controllers.launch.py
-/home/naman72060/task1/install/bot_teleop/share/bot_teleop/urdf/rover.urdf
+/home/naman72060/task1/install/bot_teleop/share/bot_teleop/urdf/rover.urdf.xacro
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel1.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel4.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering2.STL
+/home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering3.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel3.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering4.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel2.STL
-/home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steeering3.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/base_link.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering1.STL
 /home/naman72060/task1/install/bot_teleop/share/bot_teleop/scripts/forward_kinematics.py
