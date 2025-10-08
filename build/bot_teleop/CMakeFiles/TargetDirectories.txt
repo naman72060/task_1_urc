@@ -1,0 +1,9 @@
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/uninstall.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/bot_teleop_uninstall.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/test.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/edit_cache.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/rebuild_cache.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/list_install_components.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/install.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/install/local.dir
+/home/naman72060/task1/build/bot_teleop/CMakeFiles/install/strip.dir

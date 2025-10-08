@@ -1,0 +1,41 @@
+[0.013s] Invoking command in '/home/naman72060/task1/build/bot_teleop': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/naman72060/task1/build/bot_teleop -- -j12 -l12
+[0.080s] Invoked command in '/home/naman72060/task1/build/bot_teleop' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/naman72060/task1/build/bot_teleop -- -j12 -l12
+[0.093s] Invoking command in '/home/naman72060/task1/build/bot_teleop': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/naman72060/task1/build/bot_teleop
+[0.102s] -- Install configuration: ""
+[0.103s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/lib/bot_teleop/forward_kinematics.py
+[0.103s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch
+[0.103s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/gazebo_sim.launch.py
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/display_rviz.launch.py
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/launch/teleop.launch.py
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/urdf
+[0.104s] -- Installing: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/urdf/rover.urdf
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel1.STL
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel4.STL
+[0.104s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering2.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel3.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering4.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/wheel2.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steeering3.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/base_link.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/meshes/steering1.STL
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/scripts
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/scripts/forward_kinematics.py
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/worlds
+[0.105s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/worlds/depot.world
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/ament_index/resource_index/package_run_dependencies/bot_teleop
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/ament_index/resource_index/parent_prefix_path/bot_teleop
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/environment/ament_prefix_path.sh
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/environment/ament_prefix_path.dsv
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/environment/path.sh
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/environment/path.dsv
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/local_setup.bash
+[0.106s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/local_setup.sh
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/local_setup.zsh
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/local_setup.dsv
+[0.107s] -- Installing: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/package.dsv
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/ament_index/resource_index/packages/bot_teleop
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/cmake/bot_teleopConfig.cmake
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/cmake/bot_teleopConfig-version.cmake
+[0.107s] -- Up-to-date: /home/naman72060/task1/install/bot_teleop/share/bot_teleop/package.xml
+[0.108s] Invoked command in '/home/naman72060/task1/build/bot_teleop' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/naman72060/task1/build/bot_teleop
